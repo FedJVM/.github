@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <a href="https://FedJVM.github.io/"><img src="site/previews/home.jpg" width="88%" alt="FedJVM: architecture for Java systems that share data safely" /></a>
+  <a href="https://FedJVM.github.io/"><img src="https://FedJVM.github.io/site/previews/home.jpg" width="88%" alt="FedJVM: architecture for Java systems that share data safely" /></a>
 </p>
 
 **FedJVM** is a collection of open-source **Java** projects about **federated systems**: software that lets several independent parties share data and behaviour while one server stays in charge of what is true. Every project follows the same architecture and the same philosophy, and every project is explained three ways: a **live demo** you drive from the browser, a **design-first tutorial**, and **articles** on the Java features behind it. The site is plain static HTML on GitHub Pages; the project servers run on your own machine.
